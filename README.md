@@ -2,7 +2,7 @@
 
 Учебный проект Яндекс Практикума. На странице аукциона представлены три лота, история проекта и контакты организаторов.
 
-[Репозиторий проекта](https://github.com/meeucg/ono-tebe-nado-ad)
+[Репозиторий проекта](https://github.com/meeucg/ono-tebe-nado-ad) · [Макет в Figma](https://www.figma.com/design/PqHJvUBvwCsv8UmOUPWBXJ/?node-id=0-1) · [Автотесты](https://github.com/meeucg/ono-tebe-nado-ad/actions)
 
 ## Запуск
 
